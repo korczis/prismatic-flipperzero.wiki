@@ -39,6 +39,7 @@ Generated from the repository's history by [`tools/docs.py`](https://github.com/
 | `a1cc740` | 06:36 | docs(readme): link the online explorer and the wiki |
 | `4fb013a` | 06:39 | fix(site): ignore the gallery when the overview is already gone |
 | `d9d7a20` | 07:10 | fix(tests): docs and wiki tests no longer read the real README |
+| `3e6c165` | 08:13 | feat(ui): portable interface, host simulator with firmware fonts, device parity |
 
 ## What made it fast
 
